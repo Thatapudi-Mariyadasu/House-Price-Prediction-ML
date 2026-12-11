@@ -1,7 +1,2 @@
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-joblib
-fastapi
+flask>=3.0
+numpy>=1.26
